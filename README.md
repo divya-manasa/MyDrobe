@@ -107,77 +107,88 @@ A complete GenAI web application that helps you organize your wardrobe, generate
 
 ### 1. Clone or Download the Project
 
-Navigate to project directory
+Navigate to project directory:
+```bash
 cd smartstyle-ai
-
-text
+```
 
 ### 2. Set Up Environment Variables
 
-Copy the example environment file
+Copy the example environment file:
+```bash
 cp .env.example .env
+```
 
-Edit .env with your API keys
+Edit `.env` with your API keys:
 Linux/Mac:
+```bash
 nano .env
+```
 
 Windows:
+```bash
 notepad .env
+```
 
-text
-
-Add your API keys:
+Add your API keys to the `.env` file:
+```env
 GROQ_API_KEY=gsk_your_groq_api_key_here
 HUGGINGFACE_API_KEY=hf_your_huggingface_token_here
 OPENWEATHER_API_KEY=your_openweather_key_here
 SERPAPI_KEY=your_serpapi_key_here
 SECRET_KEY_JWT=your_super_secret_jwt_key_change_this
-
-text
+```
 
 ### 3. Install Python Dependencies
 
+```bash
 cd backend
 pip install -r requirements.txt
-
-text
+```
 
 ### 4. Initialize Database
 
-Run database migrations
+Run database migrations:
+```bash
 python -c "from app.database import init_db; init_db()"
+```
 
-Seed initial data
+Seed initial data:
+```bash
 python seed_data.py
-
-text
+```
 
 ## 🏃 Running the Application
 
 ### Quick Start (One Command)
 
-From project root directory
+From project root directory:
+```bash
 python backend/app/main.py
+```
 
-text
+Alternatively, you can run the application using the included startup script:
+```bash
+./run.sh
+```
 
 ### Access the Application
 
 Open your browser and navigate to:
+```
 http://localhost:8000
-
-text
+```
 
 ### Demo Account
 
-Email: demo@smartstyle.ai
-Password: Demo123!
-
-text
+Email: `demo@smartstyle.ai`
+Password: `Demo123!`
 
 ## 🐳 Docker Deployment (Optional)
 
-Build and run with Docker Compose
+Build and run with Docker Compose:
+```bash
 docker-compose up --build
+```
 
-Access at http://localhost:8000
+Access at `http://localhost:8000`
